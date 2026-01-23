@@ -1,8 +1,5 @@
 import './App.css'
 import {TodoList} from "./TodoList.tsx";
-import "./test.js"
-import {useState} from "react";
-
 
 export type TaskType = {
     id: number
@@ -11,11 +8,11 @@ export type TaskType = {
 }
 
 function App() {
-    const [tasks, setTasks] = useState<TaskType[]>([
+    const tasks = [
         {id: 1, title: "HTML&CSS", isDone: true},
         {id: 2, title: "JavaScript", isDone: false},
         {id: 3, title: "React", isDone: false},
-    ])
+    ]
     return (
         <>
             <TodoList title={"Todo List"} tasks={tasks}/>
